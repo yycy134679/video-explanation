@@ -23,17 +23,17 @@ volcengine:
   # 火山方舟 Chat API 基础地址
   base_url: "https://ark.cn-beijing.volces.com/api/v3"
   # 推理接入点 ID（请求体 model 字段实际使用此值）
-  endpoint_id: "ep-20260225230351-dx6fm"
+  endpoint_id: "ep-m-20260227145730-85ww4"
   # 目标模型名称（用于配置可读性，不直接作为请求体 model）
   target_model: "seed-2.0-lite"
   # 火山请求超时时间（秒）
   timeout_seconds: 300
   # 视频采样帧率（Chat API: video_url.fps，范围 0.2-5）
-  video_fps: 2.0
+  video_fps: 1.0
   # 思考模式（enabled/disabled/auto）
   thinking_type: "enabled"
   # 思考强度（minimal/low/medium/high，仅在 thinking_type 非 disabled 时下发）
-  reasoning_effort: "high"
+  reasoning_effort: "medium"
   # 最大输出 token 数（null 表示不显式下发）
   max_completion_tokens: null
   # 输入模式（auto/chat_url/responses_file）
@@ -58,7 +58,7 @@ parser:
   # 解析服务地址（本地 Docker 服务）
   base_url: "http://localhost:80"
   # 并发解析任务数（建议 1-5）
-  concurrency: 2
+  concurrency: 3
   # 每条任务解析前随机等待最小秒数
   pre_delay_min_seconds: 3.0
   # 每条任务解析前随机等待最大秒数
